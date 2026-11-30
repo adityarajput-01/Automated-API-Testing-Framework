@@ -1,0 +1,123 @@
+# Automated API Testing Framework
+
+## Project Overview
+
+The Automated API Testing Framework is a Java-based automation project designed to test REST APIs automatically. It uses Rest Assured and TestNG to execute API test cases and validate responses.
+
+The framework supports different HTTP methods, data-driven testing, reusable validations, logging, and Allure reporting.
+
+## Technologies Used
+
+- Java
+- Maven
+- Rest Assured
+- TestNG
+- Jackson
+- Apache POI (Excel test data)
+- JSON Schema Validation
+- Log4j2
+- Allure Report
+- IntelliJ IDEA
+
+## Key Features
+
+- GET, POST, PUT and DELETE API testing
+- Reusable API request engine
+- Request and response specifications
+- Status code and response body validation
+- Header and content-type validation
+- Query parameter and path parameter testing
+- Negative API testing
+- JSON Schema validation
+- Data-driven testing using Excel and JSON
+- Response-time validation
+- Logging using Log4j2
+- Allure test reports
+
+## Project Architecture
+
+The framework follows a reusable structure:
+
+1. **Config:** Stores API configuration and properties.
+2. **Engine:** Executes API requests.
+3. **Specification:** Manages reusable request and response specifications.
+4. **Utils:** Contains reusable utilities for test data and validation.
+5. **Tests:** Contains API test classes.
+6. **Resources:** Stores configuration, test data, schemas and TestNG suite files.
+
+## Prerequisites
+
+Install the following:
+
+- JDK
+- IntelliJ IDEA
+- Git
+- Maven (or use the Maven wrapper included in the project)
+
+A local Spring Boot API backend and MySQL database are also required for the local API test suite.
+
+## Backend Setup
+
+The framework's local test suite uses a separate Spring Boot backend.
+
+Start the backend project and ensure it is running at:
+
+`http://localhost:8080`
+
+The users API endpoint is:
+
+`http://localhost:8080/api/users`
+
+Make sure the backend database is configured and available before running local tests.
+
+## Configuration
+
+The test configuration is stored in:
+
+`src/test/resources/config.properties`
+
+Update the base URLs and endpoints according to your environment.
+
+## Running the Tests
+
+Open the project in IntelliJ IDEA and allow Maven dependencies to load.
+
+Start the local Spring Boot backend.
+
+Run the TestNG suite:
+
+`local-testng-new.xml`
+
+You can also run individual test classes from IntelliJ.
+
+## Allure Reporting
+
+After test execution, generate the Allure report using:
+
+```bash
+allure.cmd generate target/allure-results --clean -o allure-report
+```
+
+Open the report using:
+
+```bash
+allure.cmd open allure-report
+```
+
+## Latest Test Execution
+
+The latest full local TestNG suite execution completed successfully:
+
+- Total tests: 40
+- Passed: 40
+- Failed: 0
+- Skipped: 0
+- Pass rate: 100%
+
+## Authentication Testing Note
+
+The current authentication test cases send a Bearer token in the request header. The local backend does not currently enforce token validation, so these tests verify request-header handling rather than actual authentication security.
+
+## Conclusion
+
+This project demonstrates API automation using Java, Rest Assured and TestNG. It provides reusable components, multiple types of API validation, data-driven testing and reporting through Allure.

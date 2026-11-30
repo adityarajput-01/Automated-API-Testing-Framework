@@ -1,0 +1,20 @@
+
+<suite name="Authentication Test Suite">
+
+    <test name="Bearer Token Authentication Tests">
+
+        <classes>
+
+            <class name="com.apitesting.tests.AuthenticationTest"/>
+
+            <class name="com.apitesting.tests.AuthenticatedPOSTTest"/>
+
+            <class name="com.apitesting.tests.AuthenticatedPUTTest"/>
+
+            <class name="com.apitesting.tests.AuthenticatedDELETETest"/>
+
+        </classes>
+
+    </test>
+
+</suite>

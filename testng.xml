@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Complete Automated API Testing Suite">
+
+    <test name="All API Testing Modules">
+
+        <classes>
+            <class name="com.apitesting.tests.FirstAPITest"/>
+            <class name="com.apitesting.tests.APIEngineTest"/>
+            <class name="com.apitesting.tests.JSONResponseValidationTest"/>
+            <class name="com.apitesting.tests.NegativeAPITest"/>
+            <class name="com.apitesting.tests.DataDrivenAPITest"/>
+            <class name="com.apitesting.tests.ResponseTimeTest"/>
+            <class name="com.apitesting.tests.QueryParameterTest"/>
+            <class name="com.apitesting.tests.PathParameterTest"/>
+            <class name="com.apitesting.tests.AuthenticationTest"/>
+            <class name="com.apitesting.tests.AuthenticatedPOSTTest"/>
+            <class name="com.apitesting.tests.AuthenticatedPUTTest"/>
+            <class name="com.apitesting.tests.AuthenticatedDELETETest"/>
+            <class name="com.apitesting.tests.ExcelDataDrivenTest"/>
+            <class name="com.apitesting.tests.JSONDataDrivenTest"/>
+            <class name="com.apitesting.tests.ReusableValidationTest"/>
+            <class name="com.apitesting.tests.advanced.SchemaValidationTest"/>
+        </classes>
+
+    </test>
+
+</suite>

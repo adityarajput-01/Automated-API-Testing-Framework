@@ -1,0 +1,23 @@
+
+[
+  {
+    "userId": 1,
+    "expectedName": "Aditya"
+  },
+  {
+    "userId": 2,
+    "expectedName": "Aman"
+  },
+  {
+    "userId": 3,
+    "expectedName": "Rahul"
+  },
+  {
+    "userId": 4,
+    "expectedName": "Aditya"
+  },
+  {
+    "userId": 5,
+    "expectedName": "Aman"
+  }
+]
