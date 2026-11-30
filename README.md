@@ -1,3 +1,12 @@
+
+![Java](https://img.shields.io/badge/Java-21-orange)
+![Maven](https://img.shields.io/badge/Maven-Build-blue)
+![Rest Assured](https://img.shields.io/badge/Rest--Assured-API%20Testing-green)
+![TestNG](https://img.shields.io/badge/TestNG-Testing-red)
+![Allure](https://img.shields.io/badge/Allure-Reporting-purple)
+![GitHub](https://img.shields.io/badge/GitHub-Repository-black)
+
+
 # Automated API Testing Framework
 
 ## Project Overview
