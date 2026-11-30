@@ -104,6 +104,17 @@ Open the report using:
 allure.cmd open allure-report
 ```
 
+## Allure Report Screenshots
+
+### Test Execution Overview
+
+![Allure Overview](screenshots/allure-overview.png)
+
+### Test Suite Results
+
+![Allure Suites](screenshots/allure-suites.png)
+
+
 ## Latest Test Execution
 
 The latest full local TestNG suite execution completed successfully:
