@@ -36,14 +36,64 @@ The framework supports different HTTP methods, data-driven testing, reusable val
 
 ## Project Architecture
 
-The framework follows a reusable structure:
+The framework follows a reusable layered architecture.
+
+```mermaid
+flowchart TD
+    A["TestNG Test Suite"] --> B["Test Classes"]
+    B --> C["API Request Engine"]
+    C --> D["Request Specification Manager"]
+    D --> E["Rest Assured"]
+    E --> F["REST API Backend"]
+    F --> G["API Response"]
+    G --> H["Response Validation"]
+    H --> I["TestNG Assertions"]
+    I --> J["Allure Reports"]
+
+    K["Configuration Properties"] --> C
+    L["Excel and JSON Test Data"] --> B
+    M["JSON Schema"] --> H
+    C --> N["Log4j2 Logging"]
+```
+
+### Architecture Components
 
 1. **Config:** Stores API configuration and properties.
 2. **Engine:** Executes API requests.
 3. **Specification:** Manages reusable request and response specifications.
-4. **Utils:** Contains reusable utilities for test data and validation.
-5. **Tests:** Contains API test classes.
-6. **Resources:** Stores configuration, test data, schemas and TestNG suite files.
+4. **Test Data:** Provides Excel and JSON test data.
+5. **Validation:** Performs response and JSON Schema validation.
+6. **Tests:** Contains API test classes.
+7. **Reporting:** Generates Allure reports and application logs.
+
+## Project Structure
+
+```text
+AutomatedAPITestingFramework/
+│
+├── src/
+│   ├── main/
+│   └── test/
+│       ├── java/com/apitesting/
+│       │   ├── config/
+│       │   ├── engine/
+│       │   ├── specification/
+│       │   ├── testdata/
+│       │   ├── tests/
+│       │   └── validation/
+│       │
+│       └── resources/
+│           ├── schemas/
+│           ├── testdata/
+│           ├── config.properties
+│           ├── allure.properties
+│           └── log4j2.xml
+│
+├── screenshots/
+├── pom.xml
+├── README.md
+└── local-testng-new.xml
+```
 
 ## Prerequisites
 
@@ -80,11 +130,10 @@ Update the base URLs and endpoints according to your environment.
 
 ## Running the Tests
 
-Open the project in IntelliJ IDEA and allow Maven dependencies to load.
-
-Start the local Spring Boot backend.
-
-Run the TestNG suite:
+1. Open the project in IntelliJ IDEA.
+2. Allow Maven dependencies to load.
+3. Start the local Spring Boot backend.
+4. Run the TestNG suite:
 
 `local-testng-new.xml`
 
@@ -113,7 +162,6 @@ allure.cmd open allure-report
 ### Test Suite Results
 
 ![Allure Suites](screenshots/allure-suites.png)
-
 
 ## Latest Test Execution
 
